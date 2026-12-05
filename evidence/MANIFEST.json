@@ -1,18 +1,18 @@
 {
   "schema": "ksi-harness/evidence-manifest/1",
-  "generated_at": "2026-12-04T05:14:01.648Z",
+  "generated_at": "2026-12-05T13:20:59.991Z",
   "run_uri": null,
   "locker": ".locker/evidence",
-  "bundle_count": 60,
+  "bundle_count": 64,
   "unreadable": [],
   "tampered": [],
   "checks": [
     {
       "check_id": "github.change.branch-protection",
-      "runs": 15,
+      "runs": 16,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-04T05:13:50.050Z",
-      "chain_head_sha256": "3519013766009288e1bc2a888931c207d706c5fa2e64068252f8da19c79cceca",
+      "last_collected_at": "2026-12-05T13:20:50.382Z",
+      "chain_head_sha256": "241b66ac9e905d576e0a79be44fc4531a10404d282c18660489bbc169bff305f",
       "chain_ok": true,
       "bundles": [
         {
@@ -74,15 +74,19 @@
         {
           "collected_at": "2026-12-04T05:13:50.050Z",
           "content_sha256": "3519013766009288e1bc2a888931c207d706c5fa2e64068252f8da19c79cceca"
+        },
+        {
+          "collected_at": "2026-12-05T13:20:50.382Z",
+          "content_sha256": "241b66ac9e905d576e0a79be44fc4531a10404d282c18660489bbc169bff305f"
         }
       ]
     },
     {
       "check_id": "github.change.pr-review",
-      "runs": 15,
+      "runs": 16,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-04T05:13:50.050Z",
-      "chain_head_sha256": "fed73e1a9cd807c6126fab993b2f9039d74c3bbbcebb86dacafdc985ca0392c2",
+      "last_collected_at": "2026-12-05T13:20:50.382Z",
+      "chain_head_sha256": "29d3a94de177b183d8de2fe2d1cfee6ea9131238985039c248523cfbf75d69a2",
       "chain_ok": true,
       "bundles": [
         {
@@ -144,15 +148,19 @@
         {
           "collected_at": "2026-12-04T05:13:50.050Z",
           "content_sha256": "fed73e1a9cd807c6126fab993b2f9039d74c3bbbcebb86dacafdc985ca0392c2"
+        },
+        {
+          "collected_at": "2026-12-05T13:20:50.382Z",
+          "content_sha256": "29d3a94de177b183d8de2fe2d1cfee6ea9131238985039c248523cfbf75d69a2"
         }
       ]
     },
     {
       "check_id": "github.supply-chain.dependency-alerts",
-      "runs": 15,
+      "runs": 16,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-04T05:13:50.050Z",
-      "chain_head_sha256": "b7bfdec745f83b3ed78d56bd65d70ec54b8218acdde66a8a16084dae47f0c360",
+      "last_collected_at": "2026-12-05T13:20:50.382Z",
+      "chain_head_sha256": "8ea2245d8b46372a99445f0f0f97ceab6fb757f719e3f40b011d75ba2f7b2b23",
       "chain_ok": true,
       "bundles": [
         {
@@ -214,15 +222,19 @@
         {
           "collected_at": "2026-12-04T05:13:50.050Z",
           "content_sha256": "b7bfdec745f83b3ed78d56bd65d70ec54b8218acdde66a8a16084dae47f0c360"
+        },
+        {
+          "collected_at": "2026-12-05T13:20:50.382Z",
+          "content_sha256": "8ea2245d8b46372a99445f0f0f97ceab6fb757f719e3f40b011d75ba2f7b2b23"
         }
       ]
     },
     {
       "check_id": "github.supply-chain.workflow-pinning",
-      "runs": 15,
+      "runs": 16,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-04T05:13:50.050Z",
-      "chain_head_sha256": "5175d4db1f9aea10309d87e279a8f04054d86d0638914ab44cca70e0453a4aa1",
+      "last_collected_at": "2026-12-05T13:20:50.382Z",
+      "chain_head_sha256": "dbd56abed05952d16b105dcb5021e56e2851521d074775ff9fa8fd40c8d9128a",
       "chain_ok": true,
       "bundles": [
         {
@@ -284,9 +296,13 @@
         {
           "collected_at": "2026-12-04T05:13:50.050Z",
           "content_sha256": "5175d4db1f9aea10309d87e279a8f04054d86d0638914ab44cca70e0453a4aa1"
+        },
+        {
+          "collected_at": "2026-12-05T13:20:50.382Z",
+          "content_sha256": "dbd56abed05952d16b105dcb5021e56e2851521d074775ff9fa8fd40c8d9128a"
         }
       ]
     }
   ],
-  "root_sha256": "0473d99a7dc59649f703c92bb0ef65bc0c1e4671035ec9fd9ab058fab10c6316"
+  "root_sha256": "21102d5a43bb51e331113f35251098a1071ac1c565ed2369c4180845664635eb"
 }
