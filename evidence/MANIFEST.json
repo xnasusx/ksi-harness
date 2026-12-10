@@ -1,18 +1,18 @@
 {
   "schema": "ksi-harness/evidence-manifest/1",
-  "generated_at": "2026-12-09T17:55:49.092Z",
+  "generated_at": "2026-12-10T19:42:59.234Z",
   "run_uri": null,
   "locker": ".locker/evidence",
-  "bundle_count": 80,
+  "bundle_count": 84,
   "unreadable": [],
   "tampered": [],
   "checks": [
     {
       "check_id": "github.change.branch-protection",
-      "runs": 20,
+      "runs": 21,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-09T17:55:38.087Z",
-      "chain_head_sha256": "335b02579826de2c3d92c05f41801567328413a9bcd686f63fe51690b7c6b8be",
+      "last_collected_at": "2026-12-10T19:42:46.832Z",
+      "chain_head_sha256": "4d874809b710f253f9abb8688e7f7985dcb50896e3108430f615a3c16ab2871c",
       "chain_ok": true,
       "bundles": [
         {
@@ -94,15 +94,19 @@
         {
           "collected_at": "2026-12-09T17:55:38.087Z",
           "content_sha256": "335b02579826de2c3d92c05f41801567328413a9bcd686f63fe51690b7c6b8be"
+        },
+        {
+          "collected_at": "2026-12-10T19:42:46.832Z",
+          "content_sha256": "4d874809b710f253f9abb8688e7f7985dcb50896e3108430f615a3c16ab2871c"
         }
       ]
     },
     {
       "check_id": "github.change.pr-review",
-      "runs": 20,
+      "runs": 21,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-09T17:55:38.087Z",
-      "chain_head_sha256": "baf2bce499fbbcebfb0b21c1381f161926cb1b547be86188ae47573bf020f7f8",
+      "last_collected_at": "2026-12-10T19:42:46.832Z",
+      "chain_head_sha256": "5a9014569de65b049ca3e1ccb9b63cd8c4751fdc2e357392a6527846fc9a61be",
       "chain_ok": true,
       "bundles": [
         {
@@ -184,15 +188,19 @@
         {
           "collected_at": "2026-12-09T17:55:38.087Z",
           "content_sha256": "baf2bce499fbbcebfb0b21c1381f161926cb1b547be86188ae47573bf020f7f8"
+        },
+        {
+          "collected_at": "2026-12-10T19:42:46.832Z",
+          "content_sha256": "5a9014569de65b049ca3e1ccb9b63cd8c4751fdc2e357392a6527846fc9a61be"
         }
       ]
     },
     {
       "check_id": "github.supply-chain.dependency-alerts",
-      "runs": 20,
+      "runs": 21,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-09T17:55:38.087Z",
-      "chain_head_sha256": "61e9fd98a00e936f93a57c1bedb3b6a09d3de5ccc815d9a90b66d9b5c7ee35aa",
+      "last_collected_at": "2026-12-10T19:42:46.832Z",
+      "chain_head_sha256": "3a681d1c4b5af46392fc3ce786c73ec9b16929734596508bbc91b57d684e9813",
       "chain_ok": true,
       "bundles": [
         {
@@ -274,15 +282,19 @@
         {
           "collected_at": "2026-12-09T17:55:38.087Z",
           "content_sha256": "61e9fd98a00e936f93a57c1bedb3b6a09d3de5ccc815d9a90b66d9b5c7ee35aa"
+        },
+        {
+          "collected_at": "2026-12-10T19:42:46.832Z",
+          "content_sha256": "3a681d1c4b5af46392fc3ce786c73ec9b16929734596508bbc91b57d684e9813"
         }
       ]
     },
     {
       "check_id": "github.supply-chain.workflow-pinning",
-      "runs": 20,
+      "runs": 21,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-09T17:55:38.087Z",
-      "chain_head_sha256": "772db44726374905facd7b29e921283bac368cb76956a8f97771add257560d81",
+      "last_collected_at": "2026-12-10T19:42:46.832Z",
+      "chain_head_sha256": "29070f1aadf67d6a92a36fb3803c339cc7fb8fb4132257f9afdd583c50717692",
       "chain_ok": true,
       "bundles": [
         {
@@ -364,9 +376,13 @@
         {
           "collected_at": "2026-12-09T17:55:38.087Z",
           "content_sha256": "772db44726374905facd7b29e921283bac368cb76956a8f97771add257560d81"
+        },
+        {
+          "collected_at": "2026-12-10T19:42:46.832Z",
+          "content_sha256": "29070f1aadf67d6a92a36fb3803c339cc7fb8fb4132257f9afdd583c50717692"
         }
       ]
     }
   ],
-  "root_sha256": "a2d10570afc74fe687f1d6596cce0c80a3bb8567602b266e21c327eeff4db14c"
+  "root_sha256": "1ae3876731b16ad20142b01be14d665540b358e0b6251b72577bb59e58912337"
 }
