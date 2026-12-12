@@ -1,18 +1,18 @@
 {
   "schema": "ksi-harness/evidence-manifest/1",
-  "generated_at": "2026-12-11T20:53:31.152Z",
+  "generated_at": "2026-12-12T19:39:57.421Z",
   "run_uri": null,
   "locker": ".locker/evidence",
-  "bundle_count": 88,
+  "bundle_count": 92,
   "unreadable": [],
   "tampered": [],
   "checks": [
     {
       "check_id": "github.change.branch-protection",
-      "runs": 22,
+      "runs": 23,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-11T20:53:17.242Z",
-      "chain_head_sha256": "fa50b2b0968e4e3aa693c7c8707eba269d11b7a1e375252d984ff172583a6f74",
+      "last_collected_at": "2026-12-12T19:39:47.645Z",
+      "chain_head_sha256": "b6c59be47ef6fe74f47b5c12d660295049b10d921bca5215fdc25488c705c5cc",
       "chain_ok": true,
       "bundles": [
         {
@@ -102,15 +102,19 @@
         {
           "collected_at": "2026-12-11T20:53:17.242Z",
           "content_sha256": "fa50b2b0968e4e3aa693c7c8707eba269d11b7a1e375252d984ff172583a6f74"
+        },
+        {
+          "collected_at": "2026-12-12T19:39:47.645Z",
+          "content_sha256": "b6c59be47ef6fe74f47b5c12d660295049b10d921bca5215fdc25488c705c5cc"
         }
       ]
     },
     {
       "check_id": "github.change.pr-review",
-      "runs": 22,
+      "runs": 23,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-11T20:53:17.242Z",
-      "chain_head_sha256": "dbb5879b86da95aa7d8600eda3be0a1c2c3c70b17c5675cb36cef66fe127b27b",
+      "last_collected_at": "2026-12-12T19:39:47.645Z",
+      "chain_head_sha256": "9268d8eba1953101d81a4e773a231131d5c8930259410be554606f3e19258ee0",
       "chain_ok": true,
       "bundles": [
         {
@@ -200,15 +204,19 @@
         {
           "collected_at": "2026-12-11T20:53:17.242Z",
           "content_sha256": "dbb5879b86da95aa7d8600eda3be0a1c2c3c70b17c5675cb36cef66fe127b27b"
+        },
+        {
+          "collected_at": "2026-12-12T19:39:47.645Z",
+          "content_sha256": "9268d8eba1953101d81a4e773a231131d5c8930259410be554606f3e19258ee0"
         }
       ]
     },
     {
       "check_id": "github.supply-chain.dependency-alerts",
-      "runs": 22,
+      "runs": 23,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-11T20:53:17.242Z",
-      "chain_head_sha256": "5340860ab5ca6651ea2808219a3e5a2e76f33f1de407679159b1072090a8a87b",
+      "last_collected_at": "2026-12-12T19:39:47.645Z",
+      "chain_head_sha256": "1a737dbbcf4b8d3ee893e2eb5010899e8e4668392d52aa1a343b4b90190e4f03",
       "chain_ok": true,
       "bundles": [
         {
@@ -298,15 +306,19 @@
         {
           "collected_at": "2026-12-11T20:53:17.242Z",
           "content_sha256": "5340860ab5ca6651ea2808219a3e5a2e76f33f1de407679159b1072090a8a87b"
+        },
+        {
+          "collected_at": "2026-12-12T19:39:47.645Z",
+          "content_sha256": "1a737dbbcf4b8d3ee893e2eb5010899e8e4668392d52aa1a343b4b90190e4f03"
         }
       ]
     },
     {
       "check_id": "github.supply-chain.workflow-pinning",
-      "runs": 22,
+      "runs": 23,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2026-12-11T20:53:17.242Z",
-      "chain_head_sha256": "4c7128bbddaeb0ccb2c754cfa8ab9974533e3709aa9c1204bfa2a38ecad38ffe",
+      "last_collected_at": "2026-12-12T19:39:47.645Z",
+      "chain_head_sha256": "7a99def59603715ae998a3b62ddc686d54a4e15012641f959ebf8128b7f54191",
       "chain_ok": true,
       "bundles": [
         {
@@ -396,9 +408,13 @@
         {
           "collected_at": "2026-12-11T20:53:17.242Z",
           "content_sha256": "4c7128bbddaeb0ccb2c754cfa8ab9974533e3709aa9c1204bfa2a38ecad38ffe"
+        },
+        {
+          "collected_at": "2026-12-12T19:39:47.645Z",
+          "content_sha256": "7a99def59603715ae998a3b62ddc686d54a4e15012641f959ebf8128b7f54191"
         }
       ]
     }
   ],
-  "root_sha256": "503215b21007055f13f31cee2875c5dedb6190d902b056018485099813b24578"
+  "root_sha256": "ba7c6e4af13f56387f7b098ea82e6d7333cb9df209297f2af24de5c9d1d5db51"
 }
