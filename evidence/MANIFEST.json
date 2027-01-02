@@ -1,18 +1,18 @@
 {
   "schema": "ksi-harness/evidence-manifest/1",
-  "generated_at": "2027-01-01T12:49:20.022Z",
+  "generated_at": "2027-01-02T11:29:43.365Z",
   "run_uri": null,
   "locker": ".locker/evidence",
-  "bundle_count": 172,
+  "bundle_count": 176,
   "unreadable": [],
   "tampered": [],
   "checks": [
     {
       "check_id": "github.change.branch-protection",
-      "runs": 43,
+      "runs": 44,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2027-01-01T12:49:14.203Z",
-      "chain_head_sha256": "ae8dfe0f31f9d5c48a2d2afdfad2806dee557473633882ef49f96b186075d1cb",
+      "last_collected_at": "2027-01-02T11:29:38.187Z",
+      "chain_head_sha256": "78be8a5cc65a2277af322da4d7de17c6713bad2ff61b982606d82a02be0105c0",
       "chain_ok": true,
       "bundles": [
         {
@@ -186,15 +186,19 @@
         {
           "collected_at": "2027-01-01T12:49:14.203Z",
           "content_sha256": "ae8dfe0f31f9d5c48a2d2afdfad2806dee557473633882ef49f96b186075d1cb"
+        },
+        {
+          "collected_at": "2027-01-02T11:29:38.187Z",
+          "content_sha256": "78be8a5cc65a2277af322da4d7de17c6713bad2ff61b982606d82a02be0105c0"
         }
       ]
     },
     {
       "check_id": "github.change.pr-review",
-      "runs": 43,
+      "runs": 44,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2027-01-01T12:49:14.203Z",
-      "chain_head_sha256": "cfe2a288296ba1b5d1d3d016a753f3377dc67baba718208cb24aad92698594ff",
+      "last_collected_at": "2027-01-02T11:29:38.187Z",
+      "chain_head_sha256": "fb78b520bd92532969e5eccb7dcd855a023b30f2cf91055c65625b89b58a4c40",
       "chain_ok": true,
       "bundles": [
         {
@@ -368,15 +372,19 @@
         {
           "collected_at": "2027-01-01T12:49:14.203Z",
           "content_sha256": "cfe2a288296ba1b5d1d3d016a753f3377dc67baba718208cb24aad92698594ff"
+        },
+        {
+          "collected_at": "2027-01-02T11:29:38.187Z",
+          "content_sha256": "fb78b520bd92532969e5eccb7dcd855a023b30f2cf91055c65625b89b58a4c40"
         }
       ]
     },
     {
       "check_id": "github.supply-chain.dependency-alerts",
-      "runs": 43,
+      "runs": 44,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2027-01-01T12:49:14.203Z",
-      "chain_head_sha256": "d5f8f4351dd1a30595d2771d72a2c309cc15dad4a8733ac2fc7d64ce6cfe4bac",
+      "last_collected_at": "2027-01-02T11:29:38.187Z",
+      "chain_head_sha256": "a8abbc794e4c8a3d45aa072985c229a8588dadb7f4cb0df02091d23cfa259e71",
       "chain_ok": true,
       "bundles": [
         {
@@ -550,15 +558,19 @@
         {
           "collected_at": "2027-01-01T12:49:14.203Z",
           "content_sha256": "d5f8f4351dd1a30595d2771d72a2c309cc15dad4a8733ac2fc7d64ce6cfe4bac"
+        },
+        {
+          "collected_at": "2027-01-02T11:29:38.187Z",
+          "content_sha256": "a8abbc794e4c8a3d45aa072985c229a8588dadb7f4cb0df02091d23cfa259e71"
         }
       ]
     },
     {
       "check_id": "github.supply-chain.workflow-pinning",
-      "runs": 43,
+      "runs": 44,
       "first_collected_at": "2026-11-19T13:06:54.130Z",
-      "last_collected_at": "2027-01-01T12:49:14.203Z",
-      "chain_head_sha256": "42c42a47e5774aaebcb3e65af5fffb6c19a2d43cdc086a4d71d9b10037da9c6e",
+      "last_collected_at": "2027-01-02T11:29:38.187Z",
+      "chain_head_sha256": "d31fc1b1bb158cad819ff62e2f068f1129f1160201f955f7fa7214dbcc07a27f",
       "chain_ok": true,
       "bundles": [
         {
@@ -732,9 +744,13 @@
         {
           "collected_at": "2027-01-01T12:49:14.203Z",
           "content_sha256": "42c42a47e5774aaebcb3e65af5fffb6c19a2d43cdc086a4d71d9b10037da9c6e"
+        },
+        {
+          "collected_at": "2027-01-02T11:29:38.187Z",
+          "content_sha256": "d31fc1b1bb158cad819ff62e2f068f1129f1160201f955f7fa7214dbcc07a27f"
         }
       ]
     }
   ],
-  "root_sha256": "278a123900b1f8d64f5bb6c262b7aaed2fefbafaa0ae21860158acf0d8e04d0f"
+  "root_sha256": "9f4331b015281bd8309224b719e2547fd00a94a0b20ada7f9ed0e2e6130d7c47"
 }
